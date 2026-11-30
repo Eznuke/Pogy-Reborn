@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Secrets & local config (copy the *.template files instead)
+.env
+config.json
+
+# Local database (the bot's data, never commit it)
+data/
+*.corrupt-*
+
+# Logs
+src/assets/logs/*.log
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+core.*
